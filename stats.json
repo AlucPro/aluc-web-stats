@@ -1,8 +1,8 @@
 {
   "scope": "web+blog:v1",
   "start": "2026-12-28",
-  "endExclusive": "2026-12-30",
-  "days": 2,
-  "visitors": 4,
-  "asOf": "2026-12-30T06:41:23+08:00"
+  "endExclusive": "2026-12-31",
+  "days": 3,
+  "visitors": 5,
+  "asOf": "2026-12-31T06:46:17+08:00"
 }
